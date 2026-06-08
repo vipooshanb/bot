@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="amerckIconTitle" preserveAspectRatio="xMidYMid meet">
+  <title id="amerckIconTitle">Amerck Care icon</title>
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D8AF6" />
+      <stop offset="100%" stop-color="#0D4B9E" />
+    </linearGradient>
+    <linearGradient id="shapeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#D7E9FF" stop-opacity="0.9" />
+    </linearGradient>
+  </defs>
+  <circle cx="128" cy="128" r="128" fill="url(#bgGradient)" />
+  <path d="M78 176c1.5-17.6 12.8-67.7 13.8-72 4.1-14.1 14.5-25.8 28.7-30.2 16.3-4.9 38.7-1 55 7 11.9 5.9 21.1 16.7 26.3 29.7C214.2 153.7 200.9 184 160 192c-35.8 7.3-72.5-4.4-82-16.4zm22.6-18.1c11.2 8.4 31.5 16.4 63.5 7.2 23.6-7 36-32.6 21.9-54.5-10.4-15.2-31.3-23.9-50.4-18.6-10.3 2.8-18.2 10.5-23.6 19.7-3.5 5.9-10.8 21.6-10.4 22.9z" fill="url(#shapeGradient)" />
+  <path d="M169.8 74.8c-16.7-5.1-41.8 1.3-55.6 9.5-11.4 6.9-20.3 17.9-26.3 30.9-6.5 14.4-15.3 42-17 50.5l21.1-10.2c1.8-7.6 11.3-35.6 17-48.5 6.2-14.1 16.9-24.7 30.9-29.8 17-6.4 42.8-2.7 55 7 19.8 14.5 29 47.2 21.5 70.9-6.7 21.5-27.2 35.5-49.6 38.4l-18.8 0.8a22 22 0 0 0-21.1 17.5l-12.3 62.9c-1.1 5.7 3.2 10.9 8.9 12.1 5.8 1.2 11.1-3 12.3-8.7l12.4-62.8c1.5-7.9 8.4-13.5 16.4-13.6l18.7-0.8c28.6-1.3 54.4-30.9 52.4-60.5-1.6-23.6-16.4-51.7-36-59.4z" fill="#FFFFFF" opacity="0.95" />
+</svg>

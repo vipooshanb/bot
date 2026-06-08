@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+:root {
+  --background: #eff6ff;
+  --foreground: #0f172a;
+  --surface: #ffffff;
+  --surface-muted: #f8fafc;
+  --border: #cbd5e1;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+/* Responsive utility classes */
+@layer utilities {
+  .text-responsive-h1 {
+    @apply text-lg sm:text-xl md:text-2xl font-bold;
+  }
+  
+  .text-responsive-h2 {
+    @apply text-sm sm:text-base md:text-lg font-bold;
+  }
+  
+  .text-responsive-body {
+    @apply text-xs sm:text-xs md:text-sm;
+  }
+  
+  .text-responsive-sm {
+    @apply text-[10px] sm:text-[11px] md:text-xs;
+  }
+  
+  .p-responsive-sm {
+    @apply px-2 py-1.5 sm:px-3 sm:py-2 md:px-4 md:py-2.5;
+  }
+  
+  .p-responsive-md {
+    @apply px-3 py-2 sm:px-4 sm:py-2.5 md:px-5 md:py-3;
+  }
+  
+  .gap-responsive-sm {
+    @apply gap-1.5 sm:gap-2 md:gap-2.5;
+  }
+  
+  .gap-responsive-md {
+    @apply gap-2 sm:gap-2.5 md:gap-3;
+  }
+  
+  .touch-target {
+    @apply min-h-9 sm:min-h-10 md:min-h-11;
+  }
+
+  /* Glass Morphism Styles */
+  .glass {
+    @apply bg-white/90 backdrop-blur-md border border-slate-200/70 text-slate-900;
+  }
+
+  .glass-sm {
+    @apply bg-white/80 backdrop-blur-sm border border-slate-200/60 text-slate-900;
+  }
+
+  .glass-hover {
+    @apply hover:bg-white/95 hover:border-slate-300/80 transition-all duration-200;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-slide-in-up {
+  animation: slideInUp 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Hide scrollbar utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
